@@ -46,7 +46,7 @@ Every component is hand-designed with a soft, feminine UI and calming interactio
 
 ### Music & Emotional Reset
 - **Built-in Spotify Player:** Curated mood playlists  
-- **Music-based emotional regulation and grounding tools**
+- **Music-based Emotional Regulation and Grounding Tools**
 
 ### Growth & Reflection
 - **Career & Learning Tracker:** Skill development, goals, and progress streaks  
